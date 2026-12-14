@@ -131,11 +131,3 @@ dotnet publish DropMonAPI --configuration Release --output artifacts/publish
 Isso gera o backend e os arquivos do frontend, mas **não publica na internet**. Em produção, migrations não são aplicadas automaticamente e OpenAPI não é exposto. Prepare o banco como uma etapa controlada do deploy.
 
 Arquivos `.db`, `.db-wal`, `.db-shm` e resultados de compilação não devem entrar no Git. Os antigos arquivos auxiliares do SQLite foram retirados do versionamento; o esquema é reconstruído pelas migrations.
-
-## Decisões e próximos estudos
-
-Leia [a explicação da consolidação](docs/consolidacao.md) para entender cada mudança e [o roteiro de demonstração](docs/portfolio.md) para apresentar o projeto.
-
-Próximos passos: evolução visual, busca e paginação, autenticação, variações de produtos e estudo de PostgreSQL ou SQL Server. A troca de banco exigirá revisar o provedor EF, as migrations e a representação dos valores monetários; não é apenas trocar a string de conexão.
-
-A listagem atual retorna todos os produtos. Edições simultâneas ainda seguem a regra de que a última gravação vence. Essas limitações estão mantidas explícitas para orientar as próximas etapas.
