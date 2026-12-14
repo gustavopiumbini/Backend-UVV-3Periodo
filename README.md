@@ -1,5 +1,17 @@
 # DropMon — gestão de produtos e drops
 
+## Prévia do catálogo
+
+<p align="center">
+  <img src="versoes/catalogo/DropMonAPI/DemoAssets/camiseta.png" alt="Camiseta oversized em carvão" width="30%">
+  <img src="versoes/catalogo/DropMonAPI/DemoAssets/moletom.png" alt="Moletom preto com capuz" width="30%">
+  <img src="versoes/catalogo/DropMonAPI/DemoAssets/calca.png" alt="Calça cargo em grafite" width="30%">
+</p>
+
+<p align="center"><sub>Camiseta oversized · Moletom com capuz · Calça cargo</sub></p>
+
+Essas peças fictícias acompanham a [versão de catálogo](versoes/catalogo/README.md) e aparecem ao carregar os dados de demonstração.
+
 ## Versões disponíveis
 
 - **Catálogo visual (versão mais recente):** [versoes/catalogo](versoes/catalogo/README.md), com fotos, estoque, detalhes e filtros por categoria, drop e ano. Execute seguindo o README dessa pasta; disponível localmente na porta 5136.
