@@ -106,9 +106,3 @@ Os testes utilizam SQLite e diretórios de mídia temporários. Cobrem CRUD, val
 A migration `CatalogoComFotos` acrescenta os campos opcionais e a tabela de fotos. A migration `ProtecaoSupabase` habilita RLS e revoga o acesso direto dos papéis públicos às tabelas. A API aceita SQLite em desenvolvimento e PostgreSQL em produção pelo mesmo modelo do Entity Framework.
 
 Leia [as decisões desta versão](docs/catalogo.md) e [a origem das imagens](docs/imagens-demo.md).
-
-## Limites atuais
-
-O acesso foi projetado para um único administrador definido pelo UUID do Supabase Auth. Ainda não há recuperação de senha dentro do DropMon, múltiplos gestores, papéis diferentes ou auditoria de alterações.
-
-Filtros e busca operam no navegador sobre a lista carregada. Para um catálogo grande, o próximo passo será paginação e filtragem na API. O estoque ainda é total por peça, sem variantes por tamanho, movimentações ou histórico de auditoria.
